@@ -1,0 +1,344 @@
+{
+  "invite_group": "883262099",
+  "contact_qq": "838652229",
+  "invite_links": {
+    "qq_channel": "https://qun.qq.com/qunpro/robot/share?robot_appid=101995982",
+    "qq_group": "https://qun.qq.com/qunpro/robot/qunshare?robot_appid=101995982&robot_uin=2854209516",
+    "kook": "https://www.kookapp.cn/app/oauth2/authorize?id=10014&permissions=604929152&client_id=HElZImbB2c-IOAlI&redirect_uri=&scope=bot",
+    "heihei": "https://chat.xiaoheihe.cn/app/?bot_id=72178982"
+  },
+  "experience_groups": [
+    {"name": "①群", "server": "国际服", "number": "980210988", "join_url": "https://qm.qq.com/cgi-bin/qm/qr?k=NN53Bn8r_1YwMHR8Z6PaVwkh2dekWjTb&jump_from=webapi&authKey=YuNVOib1vs2pmgg+zjuoEI2uOMSoNzDiM6TtWnXJZ5Cx8XUiqfQhOpD+LGI/4CMl"},
+    {"name": "②群", "server": "国际服", "number": "883262099", "join_url": "https://qm.qq.com/cgi-bin/qm/qr?k=neD6yzlCLAW_RY00Ey64ZDDITTQqfQTF&jump_from=webapi&authKey=EBFYO4kfShf74DkHdboR/tkhl5l9XePF/iBuuEtCY+aAu3YXIzHEBObj/y9IAPEb"},
+    {"name": "③群", "server": "国际服", "number": "856456900", "join_url": "https://qm.qq.com/cgi-bin/qm/qr?k=Z1S1x84R4s__ze5bRaDp8BsRdATC6UYb&jump_from=webapi&authKey=SPy2zZdfi7102OC5tJ0xzFlTKAIV4qHA381KFGexKE5Xpv1tTGrf700PD/W0a7DW"},
+    {"name": "④群（国服）", "server": "国服", "number": "1003600606", "join_url": "https://qm.qq.com/cgi-bin/qm/qr?k=5krnYGYM7vCiXjXKILUPExK3JJsJzfh8&jump_from=webapi&authKey=naraab792PfMYhTpZbuXRuMZEyCy02BQNTefZIoLwgpw0on6xcSrnoV1BA/hJwev"}
+  ],
+  "video_collection": "https://space.bilibili.com/279539/lists/9522531?type=season",
+  "videos": [
+    {
+      "episode": "S01E01",
+      "title": "认识兔子·全面且专业的星际战甲机器人Warframe Rabbit",
+      "url": "https://www.bilibili.com/video/BV1csnB6AEVF/",
+      "duration": 172
+    },
+    {
+      "episode": "S01E02",
+      "title": "把沃肥机器人拉进群·邀请姿势详解·免费&付费使用方法",
+      "url": "https://www.bilibili.com/video/BV18qnC6bEPM/",
+      "duration": 181
+    },
+    {
+      "episode": "S01E03",
+      "title": "全功能介绍·100+个warframe指令的一句话简介",
+      "url": "https://www.bilibili.com/video/BV1SnnW6BEZd/",
+      "duration": 902
+    },
+    {
+      "episode": "S01E04",
+      "title": "VIP功能介绍·签到\\推送\\娱乐\\管理\\云甲甲",
+      "url": "https://www.bilibili.com/video/BV1jwnY6CEfb/",
+      "duration": 241
+    },
+    {
+      "episode": "S01E05",
+      "title": "费用详解·免费使用\\付费入群\\省萝卜技巧\\选择套餐",
+      "url": "https://www.bilibili.com/video/BV1zZna6LE3K/",
+      "duration": 276
+    },
+    {
+      "episode": "S01E06",
+      "title": "入群后操作·新兔子如何设置",
+      "url": "https://www.bilibili.com/video/BV1Rxna6TEfb/",
+      "duration": 259
+    },
+    {
+      "episode": "S02E01",
+      "title": "帮助·如何获得机器人所有指令、指令的具体教程",
+      "url": "https://www.bilibili.com/video/BV1YPHA6XEYW/",
+      "duration": 79
+    },
+    {
+      "episode": "S02E02",
+      "title": "夜灵与1999日历|地球、金星福尔图娜、火卫二魔胎之境、双衍王境、霍瓦尼亚",
+      "url": "https://www.bilibili.com/video/BV1mj4s6QEzi/",
+      "duration": 78
+    },
+    {
+      "episode": "S02E03",
+      "title": "突击、执刑官、钢铁侵袭|每日任务与每周任务、源力石、钢铁精华",
+      "url": "https://www.bilibili.com/video/BV1SV4s69Env/",
+      "duration": 93
+    },
+    {
+      "episode": "S02E04",
+      "title": "科研、灵化、恶魔塔与氏族奖励|每周周常清单 深层 时光 沉沦之地",
+      "url": "https://www.bilibili.com/video/BV1kYWJ6REjH/",
+      "duration": 115
+    },
+    {
+      "episode": "S02E05",
+      "title": "警报、入侵、活动|每日限时内容",
+      "url": "https://www.bilibili.com/video/BV1QJWH6GEAY/",
+      "duration": 92
+    },
+    {
+      "episode": "S02E06",
+      "title": "午夜电波与武形秘仪|赛季奖励 电波兑换什么 PVP任务",
+      "url": "https://www.bilibili.com/video/BV1m1Wn6vEmb/",
+      "duration": 104
+    },
+    {
+      "episode": "S02E07",
+      "title": "七大赏金总览与蛛母赏金 | 分清各种赏金任务和功能",
+      "url": "https://www.bilibili.com/video/BV1MNWp6rEyw/",
+      "duration": 76
+    },
+    {
+      "episode": "S02E08",
+      "title": "地球赏金与平原帐篷 | 刷私法、角斗士、预言MOD，刷阿耶精华",
+      "url": "https://www.bilibili.com/video/BV1qzWK6VE8C/",
+      "duration": 71
+    },
+    {
+      "episode": "S02E09",
+      "title": "金星赏金与深矿赏金 | 福尔图娜、夜帽赏金、蜘蛛",
+      "url": "https://www.bilibili.com/video/BV1CCW56kEnH/",
+      "duration": 52
+    },
+    {
+      "episode": "S02E10",
+      "title": "火卫二赏金、圣所赏金 | 英择谛赏金 解剖圣所 科维兽",
+      "url": "https://www.bilibili.com/video/BV1kCW56kEYv/",
+      "duration": 60
+    },
+    {
+      "episode": "S02E11",
+      "title": "六人组赏金、坚守者赏金 | 1999赏金 扎里曼赏金",
+      "url": "https://www.bilibili.com/video/BV175W56YEY5/",
+      "duration": 59
+    },
+    {
+      "episode": "S02E12",
+      "title": "集团任务、卡尔任务、滑板竞速、舰队进度 | 钢铁防线、均衡仲裁者、中枢苏达、佩兰数列、血色面纱、新世间 、巨人战舰、豺狼",
+      "url": "https://www.bilibili.com/video/BV1LtWX6MEkT/",
+      "duration": 84
+    },
+    {
+      "episode": "S02E13",
+      "title": "仲裁、仲裁表 | 刷生息精华 每小时效率 可按星球、任务和派系筛选地图",
+      "url": "https://www.bilibili.com/video/BV1FmWv6hEak/",
+      "duration": 116
+    },
+    {
+      "episode": "S02E14",
+      "title": "虚空裂隙任务、钢铁裂隙、九重天和预测 | 开核桃推荐的任务地图",
+      "url": "https://www.bilibili.com/video/BV1FysT6XEmj/",
+      "duration": 110
+    },
+    {
+      "episode": "S02E15",
+      "title": "开核桃 | Prime部件、裂隙地图任务的刷取建议、白金出货期望",
+      "url": "https://www.bilibili.com/video/BV1ZSsT6EEfH/",
+      "duration": 103
+    },
+    {
+      "episode": "S02E16",
+      "title": "奸商 | 虚空商人商品列表导购、推荐购买物品、预测下一期、历史带货数据、竞猜",
+      "url": "https://www.bilibili.com/video/BV12DsK6fEVu/",
+      "duration": 156
+    },
+    {
+      "episode": "S02E17",
+      "title": "言录使、玛丽、钢铁之路、每日特惠、商城折扣 |  五大商店 Darvo 苦栓 钢铁精华",
+      "url": "https://www.bilibili.com/video/BV1Egsu69Eaj/",
+      "duration": 134
+    },
+    {
+      "episode": "S02E18",
+      "title": "阿耶兑换 |  阿耶精华 Prime 重生 遗物期望  火星市集 瓦奇娅",
+      "url": "https://www.bilibili.com/video/BV1iLsu6nEQL/",
+      "duration": 76
+    },
+    {
+      "episode": "S02E19",
+      "title": "信条 终幕 武器融合计算 |  玄骸加成属性武器轮换商店  佩兰数列 1999中央商场埃莉诺",
+      "url": "https://www.bilibili.com/video/BV1Xfsz6aEuj/",
+      "duration": 121
+    },
+    {
+      "episode": "S02E20",
+      "title": "新闻、版本、更新公告 | warframe 更新和新闻 更新内容翻译和总结",
+      "url": "https://www.bilibili.com/video/BV1zvsy6WEun/",
+      "duration": 82
+    },
+    {
+      "episode": "S02E21",
+      "title": "时效、周报 | 每周任务检查清单 每天任务清单 该刷什么",
+      "url": "https://www.bilibili.com/video/BV1Jvsy6sEuL/",
+      "duration": 81
+    },
+    {
+      "episode": "S02E22",
+      "title": "Wiki、物品wiki、AI知识库问答 | 萌新资料库 AI解答warframe问题",
+      "url": "https://www.bilibili.com/video/BV1PCsC6FEnw/",
+      "duration": 108
+    },
+    {
+      "episode": "S02E23",
+      "title": "物品、物品版本 | 看武器、战甲、赋能等物品的完整档案简报",
+      "url": "https://www.bilibili.com/video/BV169s16cEsw/",
+      "duration": 68
+    },
+    {
+      "episode": "S02E24",
+      "title": "萌新指南、教程 | 大佬手把手教学、覆盖萌新常见问题、玩法、机制、共识",
+      "url": "https://www.bilibili.com/video/BV1hXs26SED5/",
+      "duration": 145
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-05",
+      "title": "三线琴 MIDI、AI 群友语音与国服市场新入口",
+      "summary": "这次更新可以用三线琴点歌、给 AI 群友设置声音，也可以单独查询星际交易中枢的挂牌。帮助搜索、武器合成和群提醒也多了几种新用法。",
+      "details": [
+        "三线琴 MIDI　发送“三线琴MIDI”随机弹一首，也可以按歌名、曲库序号或分类点歌。默认去掉贝斯和鼓，可按需保留。上次没播完，发“三线琴音乐 -继续”接着听。",
+        "AI 群友　兔子可以根据话题用语音接话，各群可分别设置声音、语速、音量和音调。它也能结合群聊图片接话、在合适时查资料，并按本群设置的表情频率发图。发送“.AI群友 语音”查看语音设置。",
+        "国服市场　新增“cmm”和“cmmr”，分别查星际交易中枢的物品和紫卡挂牌。“cm 合购 充沛*3,优雅*1”可以比较一次买齐和分开购买的总价。“紫卡价格 绝路”默认展示近三个月的官方成交周线。",
+        "武器合成与精通　“合成表 弗拉克斯，空刃”可以一次查多把武器，也支持附武器截图。“精通助手 段位15”按段位推荐装备，“精通助手 空刃”可查蓝图来源和铸造材料。",
+        "帮助与热修　帮助中心可以直接用想做的事搜索指令。在群里也可以用“帮助”加上你的问题找用法。发送“更新公告 热修 -pc”可看最新国际服热修的中文要点，也可指定版本号查询。",
+        "推送与订阅　国际服新增希图斯帐篷赏金图片推送，以及下轮赏金可查时的提醒。1999 日历改用双列奖励图。组队和中继站祝福（喷水）支持仅提醒订阅者、简短提醒或发送完整详情，也可按类型筛选。",
+        "群管理权限　新增「管理全权」「管理设置」「仅申请人」三档。群申请人可发送“.设置 群管理权限”查看各档说明并切换。"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "title": "洗紫卡规划、集团卡与荧尘排行，以及 AI 群友指令介绍",
+      "summary": "帮助中心收录最新用法，AI 群友现在可以从“按功能浏览”直接找到。",
+      "details": [
+        "洗紫卡 <武器名> <目标词条>：估算洗卡与融合路线的次数和赤毒预算，支持附当前紫卡截图；也可用别名“洗词条”。",
+        "排行 集团卡：比较六大集团可兑换卡的行情，也可输入“排行 新世间”等集团名称筛选。",
+        "排行 荧尘：比较赋能包的期望白金价值；“排行 荧尘 夜灵”等包名查询可展开成员概率与价值贡献。",
+        "奸商 竞猜、奸商 下注 <物品> <数量>、奸商 撤注 <物品/全部>：统一从奸商指令查看和参与竞猜。",
+        "AI 群友从“管理与设置”移至独立功能分类，提供开启、状态、人格、聊天兴趣、作息、学习、额度和记忆等常用指令介绍，并保留各项详细教程。"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "title": "帮助中心与网页配置中心：查用法，改设置",
+      "summary": "集中查询兔子的指令、阅读教程，编辑配置后复制一条指令发给兔子。",
+      "details": [
+        "集中查询全部公开指令、别名、参数和详细帮助子页。",
+        "新增邀请入群、套餐与萝卜说明、快速上手和常见问题。",
+        "收录已发布的视频说明书，支持关键词与季别筛选。",
+        "支持蹲、推送、直播、市场监控、紫卡监控、AI 群友、群验证和显示偏好。",
+        "支持导出当前配置并回填网页，浏览器自动保留编辑草稿。",
+        "群配置由群管理在目标群应用，个人配置只修改本人。"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "title": "VIP 小游戏已全部上线",
+      "details": [
+        "虚空币钱包　小游戏使用虚空币。个人余额和收支记录跨群共用，签到和小游戏奖励可进入钱包。",
+        "御神签　投五枚骰子抽签，完成指定小游戏挑战可获得王令。每日前三次免费。",
+        "王令系统　王令永久收藏，按累计数量升级。每日有三个出战槽，可查看图鉴，也可在公共市场买卖王令。",
+        "虚空币红包　每日首次发红包免费，群友可在限时内抓取虚空币。",
+        "无尽回廊　任务随时间推进，每小时完成一轮，最多可累计六轮一起领奖。可收集王令碎片，也能读到每趟旅程的故事。",
+        "三傻降临　白天答题生成配装，也可花虚空币强化。入夜自动参战，各群挑战夜灵 BOSS，结算后可查跨群排行。",
+        "模拟裂隙　在 120 秒内加入，按顺序四人一队模拟开核桃。",
+        "奸商竞猜　竞猜奸商下期会上架哪些商品，可查看历史累计盈亏排行。",
+        "猜词　限时抢答战甲、武器、游戏黑话等题目，也可投稿，审核通过后加入题库。",
+        "猜价格　按物品类别出题，玩家限时报价，越接近参考价越有机会获得虚空币。",
+        "群友配对　和群友答题、共同游玩，逐步成为 CP。符合条件的小游戏奖励可获得额外虚空币分成。",
+        "21 点　最多四位玩家同桌挑战庄家，其他群友也可以围观押注。",
+        "魅魔斗牛子　养成自己的角色，选流派和群友打文字对战。",
+        "快速投票　在群里发起限时投票，自动统计结果。",
+        "玩什么转盘　用三个转盘组合游戏、交易和日常活动，随机决定接下来做什么。"
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "title": "钓鱼挖矿、紫卡工具与 AI 群友",
+      "details": [
+        "钓鱼与挖矿　“钓鱼”查鱼的出没地点和推荐鱼饵，也可以从“地图”查钓鱼推荐。“挖矿”查矿物产地。",
+        "物品 Wiki 与配卡指南　“物品wiki”查官方 Wiki 的物品资料和中文翻译。“配卡指南”查人工维护的配装。",
+        "紫卡工具　“词条范围 绝路 基多暴3+1-”可按词条和正负条数筛选。“洗卡推荐”可独立查询推荐词条，“词条价差”看市场上不同词条的价差，“紫卡融合”查融合规则和词条搭配。",
+        "AI 群友　让兔子用选定的人格参与群聊，并逐步学习群里的说话习惯。功能仍在优化，持续开启会产生费用，也需要时间积累学习内容。",
+        "国服行情与掉落　国服相关价格按国服行情计算。“遗物 古A1 前A1”支持一次查多个遗物，“蹲 裂隙”默认排除安魂，订阅时可指定安魂。赏金可查看任务细节，掉落查询也收录更多掉落表之外的获取途径。"
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "title": "约组队、选紫卡与遗物收益",
+      "details": [
+        "约组队　在群内登记可游玩的时间，按星期和时段找队友，方便约六人本。",
+        "选紫卡　发送洗卡截图，比较左右两张卡的评分和取舍建议。",
+        "氏族招募　查看游戏内中文招募频道的氏族招募信息。",
+        "阿耶兑换　发送“阿耶兑换 遗物”，按白金价值比较值得兑换的核桃。",
+        "遗物与掉落　“遗物”和“开核桃”新增白金期望。掉落查询支持签到等奖励来源，“wm”也会提示这些获取途径。",
+        "推送与配卡　夜灵推送支持仅蹲。“蹲 终幕信条”支持同时指定多把武器和最低加成。配卡新增 KPM（击杀效率）流派。",
+        "更新公告　游戏更新公告支持自动翻译和重点总结。"
+      ]
+    },
+    {
+      "date": "2026-09-10",
+      "title": "新增赏金、集团任务与滑板查询",
+      "details": [
+        "蛛母赏金　可直接发送“利润收割者”或“剥削者”查询。",
+        "集团任务　支持六大集团，可用“钢铁防线任务”、“中枢苏达任务”、“新世间任务”等指令直接查询。",
+        "卡尔任务与滑板竞速　“卡尔任务”查三个公共任务，“滑板竞速”查金星的滑板竞速任务。",
+        "平原帐篷　可查夜灵平原 1～5 级帐篷赏金，“地球赏金”也会显示简要的帐篷任务。",
+        "紫卡价格　同时展示官方成交价、当前市场挂牌统计价与词条价差。"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "title": "商城、段位、铸造与市场工具",
+      "details": [
+        "商城折扣与更新公告　“商城折扣”查游戏内在售礼包，“更新公告”查完整游戏更新内容，相关消息可通过新闻推送接收。",
+        "安魂助手与武器融合　“安魂助手”给出安魂符文尝试建议，帮助减少试错。“武器融合”比较玄骸武器不同加成的融合结果和所需数量。",
+        "升级费用与赋能分解　“升级费用”查 MOD 或赋能升满所需材料，“赋能分解”查分解后可获得多少荧尘。",
+        "精通助手与声望规划　“精通助手”推荐适合升段的战甲和武器，并提供获取方式。“声望规划”帮助安排集团声望刷取。",
+        "铸造提醒　设置铸造提醒，完成时由兔子通知收取。",
+        "市场托管与市场监控　市场托管扩展到国服“cm”，支持手动顶贴。市场监控可在指定物品上架时提醒。",
+        "对话助手　查询 1999 人物的对话选项及其好感度收益。",
+        "周边、查黑金与云甲甲　“周边”提供公益展示，可联系免费上架。“查黑金”支持共同举报和查看榜单。“云甲甲”开启删档内测。"
+      ]
+    },
+    {
+      "title": "更早的功能更新",
+      "details": [
+        "物品与伤害模拟　“物品”查物品指南，“伤害模拟”用文字比较配装伤害。",
+        "组队与喷水　“组队”支持跨群发招募，“喷水”可登记中继站祝福，两项都支持用“蹲”订阅提醒。",
+        "开紫卡与开核桃　“开紫卡”提供未解锁紫卡的任务指引，“开核桃”按当前裂隙推荐可开的遗物和部件。",
+        "兔　根据官方 Wiki 回答 Warframe 游戏知识问题。",
+        "其他更新　个性化新增多款模板，紫卡分析更新售价估算，地图新增夜灵帐篷，也新增了限时世界加成查询、寻呼机文字和三线琴复刻音色。"
+      ]
+    }
+  ],
+  "personality_fonts": [
+    "默认",
+    "标题体",
+    "得意黑",
+    "华康黑体",
+    "江城圆体",
+    "男神体",
+    "普惠体",
+    "轻松手写体",
+    "真贵楷",
+    "正义体",
+    "拾陆字",
+    "手札体",
+    "舒圆体",
+    "糖圆体",
+    "微米黑",
+    "文楷",
+    "像素",
+    "小白体",
+    "一点明体",
+    "悠哉字体",
+    "源流明体",
+    "月湖体"
+  ]
+}

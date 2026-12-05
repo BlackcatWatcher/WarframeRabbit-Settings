@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f2">
+  <link rel="icon" href="./icon.webp">
+  <meta name="description" content="Warframe Rabbit 个性化编辑器四步使用教程与注意事项，包含 100 套 HTML 样式、角色抠图透明 PNG 要求、背景图、尺寸透明度、配色与个性化包导出。">
+  <title>个性化编辑器 · 兔子帮助中心</title>
+  <script>
+    try {
+      if (localStorage.getItem("warframe-rabbit-settings-theme") === "dark") {
+        document.documentElement.dataset.theme = "dark";
+        document.querySelector('meta[name="theme-color"]').content = "#1d1418";
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a><header class="site-header"><div class="header-inner"><a class="site-brand" href="./index.html"><svg viewBox="0 0 40 44" aria-hidden="true"><path d="M13 21C8 12 7 3 12 2c4-1 6 9 6 17Z" fill="var(--ear-fill)" stroke="var(--border)" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 18C11 12 10.5 6 12.6 5.5c1.9-.5 3 5.5 3.2 11.5Z" fill="var(--ear-inner)"/><path d="M22 19c1-9 5-17 10-15 4 2-1 11-6 18Z" fill="var(--ear-fill)" stroke="var(--border)" stroke-width="2" stroke-linejoin="round"/><path d="M24 18c1-6 4-11.5 6-10.5 1.8.9-1 6.5-4.2 11.5Z" fill="var(--ear-inner)"/><ellipse cx="20" cy="30" rx="13" ry="11" fill="var(--ear-fill)" stroke="var(--border)" stroke-width="2"/><ellipse cx="11.5" cy="32" rx="2.4" ry="1.5" fill="var(--pink)" opacity=".45"/><ellipse cx="28.5" cy="32" rx="2.4" ry="1.5" fill="var(--pink)" opacity=".45"/><circle cx="15" cy="29.5" r="2.1" fill="var(--eye-fill)"/><circle cx="25" cy="29.5" r="2.1" fill="var(--eye-fill)"/><circle cx="15.6" cy="28.8" r=".7" fill="#fff"/><circle cx="25.6" cy="28.8" r=".7" fill="#fff"/><path d="M18.2 33q1.8 2 3.6 0" fill="none" stroke="var(--border)" stroke-width="1.6" stroke-linecap="round"/><path d="M20 39l2.5 3.5h-5Z" fill="var(--carrot)"/><path d="M18.5 38.8q1.5-1.8 3 0" fill="none" stroke="var(--leaf)" stroke-width="1.8" stroke-linecap="round"/></svg><span><span class="brand-title">兔子帮助中心</span><span class="brand-caption">因幡帝 · 幸运白兔小铺</span></span></a><button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button><nav class="site-nav" id="site-nav" aria-label="主导航"><a href="./index.html">首页</a><a href="./invite.html">邀请入群</a><a href="./new-group.html">新群设置</a><a href="./settings.html">配置中心</a><a href="./personality.html">个性化</a><a href="./builds.html">配卡上传</a><a href="./music.html">乐谱工坊</a><a href="./help.html" aria-current="page">帮助中心</a><a href="./updates.html">更新公告</a><a href="./contact.html">联系反馈</a></nav><button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换为夜间暖窝模式" title="切换为夜间暖窝模式"><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><span class="theme-toggle-text theme-label-dark">切换晴日</span><span class="theme-toggle-text theme-label-light">切换暖夜</span></button></div></header>
+  <main id="main" class="help-personality">
+    <header class="page-head"><h1>帮助中心</h1></header>
+    <nav class="tabs" aria-label="帮助内容"><a href="./help.html">指令大全</a><a href="./quickstart.html">快速上手</a><a href="./videos.html">视频教程</a><a href="./help-invite.html">邀请入群</a><a href="./help-personality.html" aria-current="page">个性化编辑器</a></nav>
+    <section class="panel personality-guide-intro" aria-labelledby="guide-title">
+      <div>
+        <h2 id="guide-title">Warframe Rabbit 个性化编辑器使用教程</h2>
+        <p>网页版与本地便携版均采用 4 步向导：填包信息与选样式 → 传角色和背景 → 调尺寸透明度 → 调配色。下方整理了详细操作步骤与常见避坑提醒。</p>
+      </div>
+      <a class="button" href="./personality.html">打开网页版编辑器</a>
+    </section>
+    <div class="personality-guide-layout">
+      <nav class="personality-guide-index" aria-label="教程目录">
+        <strong>目录</strong>
+        <a href="#guide-open">开始使用</a>
+        <a href="#guide-package">第 1 步：包信息与样式</a>
+        <a href="#guide-assets">第 2 步：角色与背景图</a>
+        <a href="#guide-metrics">第 3 步：尺寸与透明度</a>
+        <a href="#guide-colors">第 4 步：配色与预览</a>
+        <a href="#guide-advanced">自定义 HTML 与文案</a>
+        <a href="#guide-export">导出与交付</a>
+        <a href="#guide-faq">常见问题</a>
+      </nav>
+      <div class="personality-guide-chapters">
+        <section id="guide-open" class="personality-guide-chapter" tabindex="-1">
+          <h3>一、开始使用（网页版与便携版）</h3>
+          <ol>
+            <li><strong>帮助中心网页版：</strong>打开网页即可直接编辑、实时预览并导出 <code>.wrpersonality</code>，无需安装软件，适合绝大多数群定制。</li>
+            <li><strong>本地便携版：</strong>解压便携包后双击 <code>WarframeRabbit-PersonalityEditor.exe</code>，浏览器会自动打开编辑页；适合需要自定义 HTML 模板的用户。</li>
+            <li><strong>新建或继续修改：</strong>页面默认自动载入一份“新建默认方案”；如果想在旧方案上继续微调，点击右上角“打开个性化包”载入已有 <code>.wrpersonality</code> 文件即可。</li>
+          </ol>
+          <p class="personality-guide-note"><strong>提醒：</strong>所有改动在点击“导出个性化包”前都只保存在当前浏览器页面中，刷新或关闭页面会丢失未导出内容，调整满意后请及时导出备份。</p>
+        </section>
+
+        <section id="guide-package" class="personality-guide-chapter" tabindex="-1">
+          <h3>二、第 1 步：填写包信息</h3>
+          <p>本步只需设置三项必要信息；新建方案使用默认基础语言、布局和备注，打开已有包时保留包内值。导入后按包内设置生效：</p>
+          <ul>
+            <li><strong>目标群号 / 群 UID（必填）：</strong>QQ 群直接填写 5–20 位纯数字群号（首位不能为 0，系统自动补 <code>1g</code>）；KOOK、黑盒语音、QQ 官方等其他平台必须填写完整群 UID（例如 <code>3g123456</code>），在群内发送 <code>.状态</code> 即可查看。<strong>请仔细核对群号</strong>，填错会导致无法正确绑定目标群。</li>
+            <li><strong>字体：</strong>从列表选择喜欢的字体。如果预览提示部分生僻字使用默认字体，其他文字仍会使用所选字体；最终可用字体以机器人提供的列表为准。</li>
+            <li><strong>HTML 样式：</strong>内置 100 套样式，占用一整行展示：
+              <ul>
+                <li>点击两侧左右箭头，或直接按键盘 <code>←</code> / <code>→</code> 方向键逐套切换；</li>
+                <li>拖动下方醒目滚动条，可快速翻动并实时定位到任意样式；</li>
+                <li>点击最下方的向下箭头展开全部样式列表，支持按名称或编号搜索，点击目标样式即可自动收起并选中。</li>
+              </ul>
+            </li>
+          </ul>
+          <p class="personality-guide-note"><strong>提示：</strong>切换内置样式时，尚未手动改动过的配色与透明度会自动跟随新样式更新，你手动调整过的参数则会保留。</p>
+        </section>
+
+        <section id="guide-assets" class="personality-guide-chapter" tabindex="-1">
+          <h3>三、第 2 步：上传角色和背景图</h3>
+          <p>点击上传区域或直接把图片拖拽进卡片，即可分别替换角色图（右下角立绘/图案）和背景图；不上传则沿用当前包内默认图片，随时可点“恢复原图”撤销替换。</p>
+          <p class="personality-guide-note"><strong>准备图片的重要注意事项：</strong></p>
+          <ul>
+            <li><strong>角色图务必先抠图透明：</strong>角色图叠加在卡片右下角，<strong>一定要先去除背景并保存为透明底 PNG</strong>；如果直接上传带白底或实色背景的图片，画面右下角会出现一大块遮挡正文的方块。</li>
+            <li><strong>裁剪掉角色图多余留白：</strong>四周留白过宽会让角色显得偏小、位置难对准，建议抠图后紧贴角色主体裁剪，朝向左侧或居中的立绘通常更贴合右下角布局。</li>
+            <li><strong>背景图注意清晰度与构图：</strong>优先选择对比度温和、画面不杂乱的高清图，避免高饱和碎纹干扰正文阅读。</li>
+            <li><strong>格式与体积限制：</strong>只接受<strong>标准 PNG 或 JPEG</strong>（不支持 WebP、GIF，也<strong>不能直接把其他格式手动改后缀为 <code>.png</code></strong>，校验会拒绝）。单张背景最大 10 MiB、角色最大 8 MiB，单边不超过 8192 px，总像素不超过 16,777,216，整个压缩包不超过 20 MiB。</li>
+          </ul>
+        </section>
+
+        <section id="guide-metrics" class="personality-guide-chapter" tabindex="-1">
+          <h3>四、第 3 步：尺寸与透明度</h3>
+          <p>每项设置都可以拖动滑块，也可以在输入框填写整数。滑块提供常用范围，输入框可以作更细的调整：</p>
+          <ul>
+            <li><strong>字号：</strong>滑块参考 <code>60–150</code>，输入框支持 <code>30–150</code>，默认 95。数值越大文字越大；调整后请切换右侧“市场”“紫卡分析”等长表预览，确认文字清晰且没有挤在一起。</li>
+            <li><strong>相对宽度：</strong>滑块参考 <code>700–1000</code>，输入框支持 <code>600–1200</code>，以 <code>800</code> 为基准。例如填 <code>1000</code> 表示所有功能整体加宽 200（默认 1200 的页面变为 1400）。</li>
+            <li><strong>角色尺寸与偏移：</strong>尺寸滑块 <code>100–280</code>（输入 <code>80–360</code>）；水平/垂直偏移滑块 <code>-200–200</code>（输入 <code>-400–400</code>），正数分别向右、向下移动，负数向左、向上移动。</li>
+            <li><strong>背景图不透明度（<code>0–100</code>）：</strong><code>0</code> 为隐藏背景图，调高让背景图更清晰。如果背景较花导致文字费眼，建议控制在 <code>20–55</code> 并配合内容底色或毛玻璃使用。</li>
+            <li><strong>内容底色不透明度 / 毛玻璃强度（<code>0–100</code>）：</strong>与“启用主内容层毛玻璃”开关互斥——关闭毛玻璃时控制正文区底色不透明度；开启毛玻璃后改为控制玻璃模糊强度，正文与角色保持清晰。</li>
+            <li><strong>角色不透明度：</strong>滑块参考 <code>0–100</code>，输入框支持 <code>0–200</code>。<code>100</code> 为正常不透明；当角色图案与正文文字重叠时，系统会自动把角色透明度减半避免挡字，若觉得太淡，可在输入框填到 <code>101–200</code> 抵消自动减半效果。</li>
+          </ul>
+        </section>
+
+        <section id="guide-colors" class="personality-guide-chapter" tabindex="-1">
+          <h3>五、第 4 步：配色与多场景预览</h3>
+          <p>配色分为“框架与主题色”（背景、外框、边框文字、主题色）与“正文与状态文字色”（基础、数值、通知、成功、信息、警告、备注），支持取色器点击或直接粘贴 6 位 HEX 色值（如 <code>#159D2B</code>）。</p>
+          <ul>
+            <li>想重置为当前 HTML 样式的官方推荐配色和透明度，点击右上角“恢复主题建议值”。</li>
+            <li><strong>导出前务必多切几个右侧预览场景：</strong>建议至少检查“仲裁”（短卡片）、“市场 / 紫卡分析”（多列数值与状态色）和“全部组件”（覆盖所有语义颜色），确认深浅背景下的所有文字对比度清晰、没有被角色挡住重要信息。</li>
+          </ul>
+          <p class="personality-guide-note">调整参数后，右侧预览会自动刷新；也可以点击预览按钮立即查看。</p>
+        </section>
+
+        <section id="guide-advanced" class="personality-guide-chapter" tabindex="-1">
+          <h3>六、进阶：自定义 HTML 与 i18n 文案（可选）</h3>
+          <p><strong>自定义 HTML 主题（便携版）：</strong>在“自定义 HTML 主题”标签页启用后，可编辑模板并上传装饰素材。请使用静态内容，不要加入脚本、表单、嵌入网页或外部资源，也不要隐藏回复正文。需要重做时可点“恢复安全基础模板”，或“切回内置样式”。网页版不能新建或修改自定义 HTML，但会保留导入包中已有的模板。</p>
+          <p><strong>i18n 文案：</strong>切换到顶部“i18n 文案（可选）”标签可修改页脚提示 <code>FooterText</code>（最多 60 字且不能换行）及各功能开头语；正文和表头由功能自身维护。批量编辑时请只改文字值，不要修改字段名或破坏 JSON 格式。</p>
+        </section>
+
+        <section id="guide-export" class="personality-guide-chapter" tabindex="-1">
+          <h3>七、导出个性化包与交付</h3>
+          <ol>
+            <li>确认第 1 步已填入正确的目标群号 / 群 UID，且右侧预览清晰无异常。</li>
+            <li>点击第 4 步底部的“完成并导出个性化包”或页面右上角“导出个性化包”。</li>
+            <li>浏览器会下载 <code>群号.wrpersonality</code> 文件（已完整打包配置、i18n 文案、背景图和角色图，<strong>无需再单独发送原图</strong>）。</li>
+            <li>把该文件发给负责导入的机器人管理员；管理员导入后会自动绑定目标群并发送启用命令。</li>
+          </ol>
+        </section>
+
+        <section id="guide-faq" class="personality-guide-chapter" tabindex="-1">
+          <h3>八、常见问题</h3>
+          <dl class="personality-guide-faq">
+            <dt>上传角色图后右下角有一块白色/实色底框：</dt>
+            <dd>角色图没有做透明背景处理。请先用抠图工具去掉背景，导出为真正的透明底 PNG 后再回到第 2 步重新上传。</dd>
+            <dt>上传图片提示“格式与扩展名不一致”或无效：</dt>
+            <dd>不能直接重命名 WebP、GIF 等图片后缀。请用画图、Photoshop 或格式转换工具重新导出为标准 PNG 或 JPEG。</dd>
+            <dt>角色图挡住正文，或者角色看起来很淡：</dt>
+            <dd>挡字时请在第 3 步调小“角色尺寸”并微调水平/垂直偏移；如果角色与正文重叠触发了防遮挡自动变淡，可将“角色不透明度”输入框调高到 <code>120–200</code>。</dd>
+            <dt>背景图加上去以后字看不清：</dt>
+            <dd>在第 3 步降低“背景图不透明度”，并提高“内容底色不透明度”或开启“毛玻璃”；同时在第 4 步调整背景色与文字色对比度。</dd>
+            <dt>网页版预览提示部分文字使用默认字体补字，或便携版缺少想要的字体：</dt>
+            <dd>少数生僻字会使用默认字体显示，不影响其他文字。缺少想用的字体时，可选择列表中的替代字体，或联系维护者确认是否可以添加。</dd>
+            <dt>导出后还想继续修改：</dt>
+            <dd>点击右上角“打开个性化包”重新载入刚导出的 <code>.wrpersonality</code> 即可继续编辑。</dd>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div><strong>WarframeRabbit · 因幡帝</strong>陪你查资料、看市场，也陪群友玩一会儿。</div><div class="footer-links"><a href="./help.html">指令大全</a><a href="./contact.html">联系黑猫</a></div></footer><div class="toast" id="site-toast" role="status" hidden></div>
+</body>
+</html>

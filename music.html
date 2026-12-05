@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f2">
+  <meta name="description" content="兔子乐谱工坊：在线编辑、试听三线琴与和弦琴乐谱，将自己的曲目保存在浏览器曲库。">
+  <link rel="icon" href="./icon.webp">
+  <title>乐谱工坊 · 兔子帮助中心</title>
+  <script>
+    try {
+      if (localStorage.getItem("warframe-rabbit-settings-theme") === "dark") {
+        document.documentElement.dataset.theme = "dark";
+        document.querySelector('meta[name="theme-color"]').content = "#1d1418";
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./site.css">
+  <link rel="stylesheet" href="./music.css">
+  <script src="./site.js" defer></script>
+  <script src="./music.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a><header class="site-header"><div class="header-inner"><a class="site-brand" href="./index.html"><svg viewBox="0 0 40 44" aria-hidden="true"><path d="M13 21C8 12 7 3 12 2c4-1 6 9 6 17Z" fill="var(--ear-fill)" stroke="var(--border)" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 18C11 12 10.5 6 12.6 5.5c1.9-.5 3 5.5 3.2 11.5Z" fill="var(--ear-inner)"/><path d="M22 19c1-9 5-17 10-15 4 2-1 11-6 18Z" fill="var(--ear-fill)" stroke="var(--border)" stroke-width="2" stroke-linejoin="round"/><path d="M24 18c1-6 4-11.5 6-10.5 1.8.9-1 6.5-4.2 11.5Z" fill="var(--ear-inner)"/><ellipse cx="20" cy="30" rx="13" ry="11" fill="var(--ear-fill)" stroke="var(--border)" stroke-width="2"/><ellipse cx="11.5" cy="32" rx="2.4" ry="1.5" fill="var(--pink)" opacity=".45"/><ellipse cx="28.5" cy="32" rx="2.4" ry="1.5" fill="var(--pink)" opacity=".45"/><circle cx="15" cy="29.5" r="2.1" fill="var(--eye-fill)"/><circle cx="25" cy="29.5" r="2.1" fill="var(--eye-fill)"/><circle cx="15.6" cy="28.8" r=".7" fill="#fff"/><circle cx="25.6" cy="28.8" r=".7" fill="#fff"/><path d="M18.2 33q1.8 2 3.6 0" fill="none" stroke="var(--border)" stroke-width="1.6" stroke-linecap="round"/><path d="M20 39l2.5 3.5h-5Z" fill="var(--carrot)"/><path d="M18.5 38.8q1.5-1.8 3 0" fill="none" stroke="var(--leaf)" stroke-width="1.8" stroke-linecap="round"/></svg><span><span class="brand-title">兔子帮助中心</span><span class="brand-caption">因幡帝 · 幸运白兔小铺</span></span></a><button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button><nav class="site-nav" id="site-nav" aria-label="主导航"><a href="./index.html">首页</a><a href="./invite.html">邀请入群</a><a href="./new-group.html">新群设置</a><a href="./settings.html">配置中心</a><a href="./personality.html">个性化</a><a href="./builds.html">配卡上传</a><a href="./music.html" aria-current="page">乐谱工坊</a><a href="./help.html">帮助中心</a><a href="./updates.html">更新公告</a><a href="./contact.html">联系反馈</a></nav><button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换为夜间暖窝模式" title="切换为夜间暖窝模式"><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><span class="theme-toggle-text theme-label-dark">切换晴日</span><span class="theme-toggle-text theme-label-light">切换暖夜</span></button></div></header>
+  <main id="main" class="music-main">
+    <section class="music-heading">
+      <div><p class="eyebrow">因幡帝 · 给飞船添点旋律</p><h1>乐谱工坊<span class="music-mark" aria-hidden="true">♫</span></h1><p class="muted">把脑海里的旋律，写成下一次合奏。</p></div>
+      <div class="instrument-tabs" role="tablist" aria-label="选择乐器">
+        <button id="tab-shawzin" type="button" role="tab" aria-selected="true" aria-controls="editor-panel" data-type="shawzin">三线琴<span>弦上写旋律</span></button>
+        <button id="tab-manda" type="button" role="tab" aria-selected="false" aria-controls="editor-panel" data-type="manda" tabindex="-1">和弦琴<span>三轨编节奏</span></button>
+      </div>
+    </section>
+    <p id="music-message" class="music-message" role="status" hidden></p>
+    <div class="music-layout">
+      <aside class="music-library" aria-label="我的曲库">
+        <div class="library-heading"><h2>我的曲库 <span id="library-count" class="count-badge">0</span></h2><button id="new-song" class="button small" type="button">＋ 新建</button></div>
+        <label class="sr-only" for="library-search">搜索我的曲库</label><input id="library-search" type="search" placeholder="找一首自己的歌…">
+        <p class="library-caption">示范曲目</p><div id="default-song"></div>
+        <p class="library-caption">我的作品</p><div id="library-list"></div>
+        <div class="library-footer"><p>曲库与草稿保存在当前浏览器。<br>换设备前，可以导出备份带走。</p><div class="actions"><button id="backup-export" class="button small" type="button">导出曲库</button><button id="backup-import" class="button small" type="button">导入曲库</button></div><input id="backup-file" type="file" accept=".json,application/json" hidden></div>
+      </aside>
+      <section id="editor-panel" class="music-editor" role="tabpanel" aria-labelledby="tab-shawzin">
+        <div class="song-heading"><div class="song-title-field"><label for="song-title">当前曲目</label><input id="song-title" maxlength="80" placeholder="给这首曲子起个名字"><span id="draft-status" class="draft-status">草稿自动保存</span></div><div class="actions"><button id="save-song" class="button primary" type="button">保存到曲库</button><button id="save-copy" class="button" type="button">另存为</button></div></div>
+        <div class="music-toolbar"><div class="actions"><button id="play-song" class="button primary" type="button">▶ 试听</button><button id="stop-song" class="button" type="button">■ 停止</button><label class="music-check"><input id="loop-song" type="checkbox">循环</label></div><div class="actions"><label class="inline-field" for="play-speed">速度<select id="play-speed"><option value="0.5">50%</option><option value="0.75">75%</option><option value="1" selected>100%</option><option value="1.25">125%</option><option value="1.5">150%</option></select></label><button id="undo-song" class="button small" type="button" disabled>↶ 撤销</button><button id="redo-song" class="button small" type="button" disabled>↷ 重做</button></div></div>
+        <div class="playback-strip"><label class="sr-only" for="song-position">试听进度</label><input id="song-position" type="range" min="0" max="8" value="0" step="0.0625"><output id="song-clock" for="song-position">0:00 / 0:08</output></div>
+        <div id="shawzin-controls" class="sound-controls"><label>琴的音色<select id="shawzin-instrument"></select></label><label>调式<select id="shawzin-scale"></select></label><label class="volume-field">音量 <output id="shawzin-volume-label">70%</output><input id="shawzin-volume" type="range" min="0" max="100" value="70"></label><label class="music-check"><input id="alt-mode" type="checkbox">双衍备用音符</label></div>
+        <div id="manda-master-controls" class="sound-controls manda-master-controls" hidden><label class="volume-field">总音量 <output id="manda-volume-label" for="manda-volume">100%</output><input id="manda-volume" type="range" min="0" max="200" value="100"></label><span class="muted">试听总音量 · 最高 200%</span></div>
+        <div id="manda-controls" class="manda-controls" hidden></div>
+        <div class="score-heading"><div><h2 id="score-title">弦音编辑</h2><p id="score-hint" class="muted">点空白处写音符，点已有音符删除；左侧音名可试听。</p></div><span id="note-count" class="music-chip"></span></div>
+        <div id="shawzin-page-tools" class="score-tools"><div class="actions"><button id="page-prev" class="button small" type="button" aria-label="前八秒">←</button><label class="inline-field" for="score-page">时间段<select id="score-page"></select></label><button id="page-next" class="button small" type="button" aria-label="后八秒">→</button></div><label class="inline-field" for="snap-tick">落点间隔<select id="snap-tick"><option value="1">1/16 秒</option><option value="2" selected>1/8 秒</option><option value="4">1/4 秒</option><option value="8">1/2 秒</option></select></label><label class="music-check"><input id="show-chords" type="checkbox">显示和声音符</label><label class="music-check"><input id="loop-page" type="checkbox">本段循环</label></div>
+        <div class="score-scroll" id="score-scroll"><div class="score-grid" id="score-grid" aria-label="乐谱编辑区"></div></div>
+        <div class="score-bottom"><p class="muted" id="score-scale-note">每格一个落点，横向是时间，纵向是音高。</p><div class="actions"><button id="copy-page" class="button small" type="button">复制本段</button><button id="paste-page" class="button small" type="button" disabled>粘贴本段</button><button id="clear-page" class="button small" type="button">清空本段</button></div></div>
+        <div id="manda-bar-tools" class="score-tools" hidden><label class="inline-field" for="manda-bar">小节<select id="manda-bar"><option value="0">第 1 小节</option><option value="1">第 2 小节</option><option value="2">第 3 小节</option><option value="3">第 4 小节</option></select></label><button id="copy-bar" class="button small" type="button">复制小节</button><button id="paste-bar" class="button small" type="button" disabled>粘贴小节</button><button id="clear-bar" class="button small" type="button">清空小节</button></div>
+        <details id="precise-notes" class="music-details"><summary>精确编辑音符 <span>按时间、弦与品位调整</span></summary><div class="note-entry"><label>时间（秒）<input id="note-time" type="number" min="0" max="239.9375" step="0.0625" value="0"></label><label>弦 / 品位<select id="note-key"></select></label><button id="add-note" class="button" type="button">添加音符</button><button id="stretch-notes" class="button" type="button">将试听速度应用到谱码</button></div><div id="note-list" class="precise-note-list"></div></details>
+        <div class="export-tools"><div><h2>把旋律带走</h2><p class="muted">导入已有谱码，或导出这次创作。</p></div><div class="actions"><button id="import-code" class="button" type="button">导入谱码</button><button id="copy-code" class="button" type="button">复制谱码</button><button id="share-song" class="button" type="button">分享链接</button><button id="export-image" class="button" type="button">导出图片</button><button id="export-wav" class="button" type="button">导出 WAV</button></div></div>
+        <details class="music-details"><summary>谱码与使用说明</summary><label class="sr-only" for="current-code">当前谱码</label><textarea id="current-code" rows="3" readonly spellcheck="false"></textarea><p id="code-help" class="muted"></p><p class="muted">空格键播放 / 暂停，Ctrl / ⌘ + Z 撤销，Ctrl / ⌘ + Shift + Z 重做。试听速度只影响试听和 WAV；三线琴可将速度应用到谱码。</p></details>
+      </section>
+    </div>
+    <p class="music-credits">乐谱处理与音色源自 Buff00n 的 <a href="https://github.com/buff0000n/shawzinscore" target="_blank" rel="noopener noreferrer">Shawzinscore</a>（Shawzintab 后继版本）与 <a href="https://github.com/buff0000n/mandascore" target="_blank" rel="noopener noreferrer">Mandascore</a> · <a href="./music-assets/LICENSE-shawzinscore.txt">MIT 许可</a> / <a href="./music-assets/LICENSE-mandascore.txt">MIT 许可</a></p>
+  </main>
+  <dialog id="code-dialog" class="music-dialog"><form method="dialog"><div class="dialog-heading"><h2 id="code-dialog-title">导入谱码</h2><button class="button small" type="submit" value="cancel" aria-label="关闭弹窗">✕</button></div><label id="code-dialog-label" for="code-input">粘贴谱码或分享链接</label><textarea id="code-input" rows="7" spellcheck="false"></textarea><p id="import-error" role="alert" hidden></p><div class="actions"><button id="read-code-file" class="button" type="button">读取谱码文件</button><button id="apply-code" class="button primary" type="button">导入到编辑区</button></div><input id="code-file" type="file" accept=".txt,text/plain" hidden></form></dialog>
+  <footer class="site-footer"><div><strong>WarframeRabbit · 因幡帝</strong>陪你查资料、看市场，也陪群友玩一会儿。</div><div class="footer-links"><a href="./help.html">指令大全</a><a href="./contact.html">联系黑猫</a></div></footer><div class="toast" id="site-toast" role="status" hidden></div>
+</body>
+</html>
